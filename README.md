@@ -18,10 +18,10 @@ An example of me hacking: a former client offered me a PCR machine during a hack
 
 ## Stuff I've Worked On Privately
 
-- At EXO Labs, I led the research behind [evML](https://github.com/exo-explore/evML/blob/main/A_Preliminary_Report_On_evML.pdf). Why make everyone put up a slashable deposit when you can spot-check their work and ban any device caught cheating? The cost of breaking the TEE serves as the deposit, and you only pay it if you fancy cheating.
-- In 2022, young and naïve, I attempted to reinvent the banknote. Mine contained a cryptographic smart card and was redeemable for Bitcoin.
-- I built the operating system for Market Machines’ “Cash to Kalshi” ATM-like thing. I published the [NixOS appliance template](https://github.com/ToxicPine/nixos-appliance-template) as open source. I also designed and physically built the metal enclosures, and made [this video](https://lnkd.in/p/e4bHr54i), which I personally find very funny.
-- In Shenzhen, I helped some friends build a wearable cortisol sensor featuring custom-made microscopic needles. I designed the PCBs, wrote the firmware in Rust and built the mobile app.
-- I made [Friends From The Files](https://chromewebstore.google.com/detail/friends-from-the-files/ppdpangpgogfepjbladiibkgjlcopgfa), a Chrome extension that cross-references the names of your LinkedIn connections with those in the Epstein court documents. The Chrome Web Store lists it under “Just for Fun”.
+- [evML](https://github.com/exo-explore/evML/blob/main/A_Preliminary_Report_On_evML.pdf) — At EXO Labs, I led research into replacing upfront slashable deposits with the cost of breaking a TEE. A deposit you only pay if you fancy cheating.
+- [Sterling Banknotes](https://github.com/ToxicPine/sterlingnotes-wallet) — In 2022, young and naïve, I attempted to reinvent the banknote. Mine contained a cryptographic smart card and was redeemable for Bitcoin.
+- [Cash to Kalshi](https://lnkd.in/p/e4bHr54i) — I built the operating system for Market Machines’ ATM-like thing ([open-source template](https://github.com/ToxicPine/nixos-appliance-template)). I also designed and physically built the metal enclosures, and made the linked video, which I personally find very funny.
+- [The Human Exploration Company](https://humanexploration.co) — In Shenzhen, I helped some friends build a wearable cortisol sensor featuring custom-made microscopic needles. I designed the PCBs, wrote the firmware in Rust and built the mobile app.
+- [Friends From The Files](https://chromewebstore.google.com/detail/friends-from-the-files/ppdpangpgogfepjbladiibkgjlcopgfa) — A Chrome extension that cross-references your LinkedIn connections with the Epstein court documents. The Chrome Web Store lists it under “Just for Fun”.
 
 I occasionally [write things here](https://toxicpine.github.io/).
