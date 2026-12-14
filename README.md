@@ -11,11 +11,11 @@ An example of me hacking: a former client offered me a PCR machine during a hack
 ## Some Open Source Stuff (Curated)
 
 - [SuperVM](https://github.com/ToxicPine/SuperVM) — I was renting VMs to friends and wanted to see how many I could pack onto the same server at once. Along the way I discovered [one weird trick for deduplicating memory pages that AWS doesn't want you to know about](https://toxicpine.github.io/posts/MultiplyingVMDensity/).
-- [nix-container](https://github.com/ToxicPine/nix-container) — I wanted to host persistent, multi-user Linux environments on the likes of Fly.io.
 - [nix-supervise](https://github.com/ToxicPine/nix-supervise) — I needed something to keep services running in the aforementioned containers. You can now use the same Nix service definitions on Linux, macOS and in Docker.
 - [Nixie](https://github.com/ToxicPine/nixie) — For those of you who love Nix and would like to inflict it on people who don't have it installed, I maintain a fork of Nixie with a few fixes and tweaks.
 - [/offload](https://github.com/ToxicPine/offloads) — Type `/offload` in Claude Code or Codex to send a task, your working directory and your development environment to another computer. You may now shut your laptop.
 - [hometool](https://github.com/ToxicPine/hometool) — I used overlapping isochrones to optimise where I live in London, then got an agent to trawl Rightmove and SpareRoom for me.
+- [nix-container](https://github.com/ToxicPine/nix-container) — I wanted to host persistent, multi-user Linux environments on the likes of Fly.io.
 - [Veracity Labs](https://github.com/VeracityLabs) — I founded a company to prove a photograph came from a real camera without telling you *which* camera. We ended up with [a general-purpose anonymous credential system](https://github.com/VeracityLabs/nameless-py) and, somewhat less predictably, [a bioreactor](https://github.com/VeracityLabs/truth-machines).
 
 ## Stuff I've Worked On Privately
