@@ -24,4 +24,10 @@ An example of me hacking: a former client offered me a PCR machine during a hack
 - [The Human Exploration Company](https://humanexploration.co) — In Shenzhen, I helped some friends build a wearable cortisol sensor featuring custom-made microscopic needles. I designed the PCBs, wrote the firmware in Rust and built the mobile app.
 - [Friends From The Files](https://chromewebstore.google.com/detail/friends-from-the-files/ppdpangpgogfepjbladiibkgjlcopgfa) — A Chrome extension that cross-references your LinkedIn connections with the Epstein court documents. The Chrome Web Store lists it under “Just for Fun”.
 
+## Affiliations
+
+- [HomeDAO](https://homedao.xyz) — I was in Cohort One, alongside the founders of EXO Labs and pump.fun.
+- [Entrepreneurs First](https://www.joinef.com/) — I participated in the Summer 2025 cohort.
+- [University of Oxford](https://www.ox.ac.uk/) — I read Philosophy and Economics at Brasenose College, somewhat.
+
 I occasionally [write things here](https://toxicpine.github.io/).
