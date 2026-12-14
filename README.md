@@ -15,7 +15,7 @@ An example of me hacking: a former client offered me a PCR machine during a hack
 - [nix-supervise](https://github.com/ToxicPine/nix-supervise) — I needed something to keep services running in the aforementioned containers. You can now use the same Nix service definitions on Linux, macOS and in Docker.
 - [Nixie](https://github.com/ToxicPine/nixie) — For those of you who love Nix and would like to inflict it on people who don't have it installed, I maintain a fork of Nixie with a few fixes and tweaks.
 - [/offload](https://github.com/ToxicPine/offloads) — Type `/offload` in Claude Code or Codex to send a task, your working directory and your development environment to another computer. You may now shut your laptop.
-- [hometool](https://github.com/ToxicPine/hometool) — I wanted to tell an agent “find me a room in London within half an hour of here and forty minutes of there, somewhere with lots of pubs, preferably on a quiet street”. This gives it the tools to work out where on earth that is and search Rightmove and SpareRoom within the resulting oddly shaped polygon.
+- [hometool](https://github.com/ToxicPine/hometool) — I used overlapping isochrones to optimise where I live in London, then got an agent to trawl Rightmove and SpareRoom for me.
 - [Veracity Labs](https://github.com/VeracityLabs) — I founded a company to prove a photograph came from a real camera without telling you *which* camera. We ended up with [a general-purpose anonymous credential system](https://github.com/VeracityLabs/nameless-py) and, somewhat less predictably, [a bioreactor](https://github.com/VeracityLabs/truth-machines).
 
 ## Stuff I've Worked On Privately
