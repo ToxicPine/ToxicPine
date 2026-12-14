@@ -20,7 +20,7 @@ An example of me hacking: a former client offered me a PCR machine during a hack
 
 ## Stuff I've Worked On Privately
 
-- At EXO Labs, I led the research behind [evML](https://github.com/exo-explore/evML/blob/main/A_Preliminary_Report_On_evML.pdf). Suppose I pay you to run a neural network on your computer and catch you making up the answers. I could ban your account, but you could make another one. What if I banned your computer? We modelled how often I'd have to spot-check your work for honesty to be your most profitable strategy.
+- At EXO Labs, I led the research behind [evML](https://github.com/exo-explore/evML/blob/main/A_Preliminary_Report_On_evML.pdf). Why make everyone put up a slashable deposit when you can spot-check their work and ban any device caught cheating? The cost of breaking the TEE serves as the deposit, and you only pay it if you fancy cheating.
 - In 2022, young and naïve, I attempted to reinvent the banknote. Mine contained a cryptographic smart card and was redeemable for Bitcoin.
 - I built the operating system for Market Machines’ “Cash to Kalshi” ATM-like thing. I published the [NixOS appliance template](https://github.com/ToxicPine/nixos-appliance-template) as open source. I also designed and physically built the metal enclosures, and made [this video](https://lnkd.in/p/e4bHr54i), which I personally find very funny.
 - In Shenzhen, I helped some friends build a wearable cortisol sensor featuring custom-made microscopic needles. I designed the PCBs, wrote the firmware in Rust and built the mobile app.
