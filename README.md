@@ -1,5 +1,3 @@
-# Hi. I'm Arbion, I'm an engineer.
-
 I have no business being in software. I began studying Philosophy at the University of Oxford, then immediately (and prematurely) defected to specialise in the artisanal craft of software. My joy was spoilt in November 2025 by Anthropic's release of Opus 4.5.
 
 I was born in 2004. As of December 2026, I've worked four fixed-term software contract gigs, tried two jobs and raised pre-seed capital once. I've worked in three US states, two countries in Europe and China. I've dabbled in a great many disciplines and would describe myself as a hacker. I enjoy hackathons.
