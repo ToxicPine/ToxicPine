@@ -18,11 +18,11 @@ An example of me hacking: a former client offered me a PCR machine during a hack
 
 ## Stuff I've Worked On Privately
 
-- [evML](https://github.com/exo-explore/evML/blob/main/A_Preliminary_Report_On_evML.pdf) — At EXO Labs, I led research into replacing upfront slashable deposits with the cost of breaking a TEE. A deposit you only pay if you fancy cheating.
 - [Sterling Banknotes](https://github.com/ToxicPine/sterlingnotes-wallet) — In 2022, young and naïve, I attempted to reinvent the banknote. Mine contained a cryptographic smart card and was redeemable for Bitcoin.
+- [evML](https://github.com/exo-explore/evML/blob/main/A_Preliminary_Report_On_evML.pdf) — At EXO Labs, I led research into replacing upfront slashable deposits with the cost of breaking a TEE. A deposit you only pay if you fancy cheating.
+- [Friends From The Files](https://chromewebstore.google.com/detail/friends-from-the-files/ppdpangpgogfepjbladiibkgjlcopgfa) — A Chrome extension that cross-references your LinkedIn connections with the Epstein court documents. The Chrome Web Store lists it under “Just for Fun”.
 - [Cash to Kalshi](https://lnkd.in/p/e4bHr54i) — I built the operating system for Market Machines’ ATM-like thing ([open-source template](https://github.com/ToxicPine/nixos-appliance-template)). I also designed and physically built the metal enclosures, and made the linked video, which I personally find very funny.
 - [The Human Exploration Company](https://humanexploration.co) — In Shenzhen, I helped some friends build a wearable cortisol sensor featuring custom-made microscopic needles. I designed the PCBs, wrote the firmware in Rust and built the mobile app.
-- [Friends From The Files](https://chromewebstore.google.com/detail/friends-from-the-files/ppdpangpgogfepjbladiibkgjlcopgfa) — A Chrome extension that cross-references your LinkedIn connections with the Epstein court documents. The Chrome Web Store lists it under “Just for Fun”.
 
 ## Affiliations
 
