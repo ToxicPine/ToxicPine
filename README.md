@@ -14,9 +14,9 @@ As of December 2026, I've worked four fixed-term software contract gigs, tried t
 - [Ambit](https://github.com/ToxicPine/ambit) — `ambit deploy my-app.lab` hosts your app in the cloud and makes it available as `my-app.lab` via your private DNS. It’s a place to host whatever you’ve just hacked together and decide who gets access later.
 - [/offload](https://github.com/ToxicPine/offloads) — Type `/offload` in Claude Code or Codex to send a task, your working directory and your development environment to another computer. You may now shut your laptop.
 - [hometool](https://github.com/ToxicPine/hometool) — I used intersecting isochrones to identify the best residential postcodes in London, then got an agent to trawl Rightmove and SpareRoom for me.
-- [Bernays](https://github.com/ToxicPine/bernays) — You can now vibe-code a small army of people who agree with you on Reddit, Twitter and LinkedIn.
-- [WebFinger](https://github.com/ToxicPine/webfinger) — A place to store and look up information about people on your Tailscale network, from public keys to social profiles.
-- [Nestail](https://github.com/ToxicPine/Nestail) — For when you’ve got multiple web apps running on a remote machine and only want to forward one port. `localhost:4096/3000/` takes you to whatever’s running on port 3000.
+- [bernays](https://github.com/ToxicPine/bernays) — You can now vibe-code a small army of people who agree with you on Reddit, Twitter and LinkedIn.
+- [webfinger](https://github.com/ToxicPine/webfinger) — A place to store and look up information about people on your Tailscale network, from public keys to social profiles.
+- [nestail](https://github.com/ToxicPine/Nestail) — For when you’ve got multiple web apps running on a remote machine and only want to forward one port. `localhost:4096/3000/` takes you to whatever’s running on port 3000.
 - [nix-container](https://github.com/ToxicPine/nix-container) — For hosting mutable, persistent, multi-user Linux environments on the likes of Fly.io.
 - [nix-supervise](https://github.com/ToxicPine/nix-supervise) — You can now use the same Nix service definitions on Linux, macOS and in Docker.
 - [Veracity Labs](https://github.com/VeracityLabs) — I founded a company to prove a photograph came from a real camera without telling you *which* camera. We ended up with [a general-purpose anonymous credential system](https://github.com/VeracityLabs/nameless-py) and, somewhat less predictably, [a bioreactor](https://github.com/VeracityLabs/truth-machines).
