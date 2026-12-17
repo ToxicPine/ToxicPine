@@ -10,7 +10,7 @@ As of December 2026, I've worked four fixed-term software contract gigs, tried t
 
 ## Some Open Source Stuff (Curated)
 
-- [SuperVM](https://github.com/ToxicPine/SuperVM) — I was renting VMs to friends and wanted to see how many I could pack onto the same server at once. Along the way I discovered [one weird trick for deduplicating memory pages between VMs that AWS doesn't want you to know about](https://toxicpine.github.io/posts/MultiplyingVMDensity/).
+- [SuperVM](https://github.com/ToxicPine/SuperVM) — I was renting VMs to friends and wanted to see how many I could pack onto the same server at once. Along the way I discovered one weird trick for deduplicating memory pages between VMs that AWS doesn't want you to know about.
 - [Ambit](https://github.com/ToxicPine/ambit) — `ambit deploy my-app.lab` hosts your app in the cloud and makes it available as `my-app.lab` via your private DNS. It’s a place to host whatever you’ve just hacked together and decide who gets access later.
 - [/offload](https://github.com/ToxicPine/offloads) — Type `/offload` in Claude Code or Codex to send a task, your working directory and your development environment to another computer. You may now shut your laptop.
 - [hometool](https://github.com/ToxicPine/hometool) — I used intersecting isochrones to identify the best residential postcodes in London, then got an agent to trawl Rightmove and SpareRoom for me.
