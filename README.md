@@ -14,7 +14,6 @@ As of December 2026, I've worked four fixed-term software contract gigs, tried t
 - [Ambit](https://github.com/ToxicPine/ambit) — `ambit deploy my-app.lab` hosts your app in the cloud and makes it available as `my-app.lab` via your private DNS. It’s a place to host whatever you’ve just hacked together and decide who gets access later.
 - [/offload](https://github.com/ToxicPine/offloads) — Type `/offload` in Claude Code or Codex to send a task, your working directory and your development environment to another computer. You may now shut your laptop.
 - [hometool](https://github.com/ToxicPine/hometool) — I used intersecting isochrones to identify the best residential postcodes in London, then got an agent to trawl Rightmove and SpareRoom for me.
-- [preform-linux](https://github.com/ToxicPine/preform-linux) — I ported Formlabs’ 3D printing software to Linux by stitching together the interface from their Mac app and the innards of their native Linux server.
 - [Bernays](https://github.com/ToxicPine/bernays) — You can now vibe-code a small army of people who agree with you on Reddit, Twitter and LinkedIn.
 - [WebFinger](https://github.com/ToxicPine/webfinger) — A place to store and look up information about people on your Tailscale network, from public keys to social profiles.
 - [nix-container](https://github.com/ToxicPine/nix-container) — For hosting mutable, persistent, multi-user Linux environments on the likes of Fly.io.
